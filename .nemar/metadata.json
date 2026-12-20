@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study P)",
-  "description": "Study P of the bigP3BCI collection, an open and machine-learning-ready P300-based brain-computer interface speller dataset. It contains 32-channel EEG recorded over two sessions from 19 participants diagnosed with amyotrophic lateral sclerosis (ALS), who used a 9x8 character grid with predictive and non-predictive spelling paradigms. Target and non-target flashes are annotated with HED tags to support P300 detection and BCI benchmarking. Note: the auto-generated 'Health status: healthy' line in the README is a template default; the study population is the ALS cohort described in the source bigP3BCI dataset.",
-  "methods_description": "EEG was recorded with a g.USBamp amplifier (g.tec) at 256 Hz from 32 channels placed according to the 10-20 system. Participants performed a visual P300 speller task on a 9x8 grid with online feedback in a laboratory. Each participant completed a calibration phase followed by test sessions.",
+  "description": "This dataset contains EEG recordings from 19 participants with amyotrophic lateral sclerosis (ALS) performing a P300-based brain-computer interface speller task. It is Study P of the bigP3BCI collection and uses a 9x8 character grid with predictive and non-predictive spelling. Data were recorded over two sessions per subject with 32 channels at 256 Hz, and are provided in BIDS format with HED event annotations for machine learning and BCI benchmarking.",
+  "methods_description": "EEG was recorded with a g.USBamp amplifier (g.tec) from 32 channels placed in a standard 10-20 montage, sampled at 256 Hz. Participants completed a visual P300 speller task with Target and NonTarget flashes, using a calibration-then-test design with online feedback in a laboratory setting.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,10 +37,7 @@
       "term": "speller"
     },
     {
-      "term": "Amyotrophic Lateral Sclerosis",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
+      "term": "amyotrophic lateral sclerosis"
     },
     {
       "term": "event-related potentials"
@@ -87,8 +84,9 @@
     ".json",
     ".md",
     ".tsv",
+    ".txt",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "8b1b2769f648ce27e1ca600af5c74c7c50cd343d282e258e338f7f72c8f38fef"
+  "source_hash": "6ff3a4f377ee39ee1aa617072729aea6c37335f4b4a7cf9fe397ba9f67a885b8"
 }
